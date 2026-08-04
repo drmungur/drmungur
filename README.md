@@ -1,112 +1,80 @@
-<a href="https://github.com/drmungur">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/drmungur/drmungur/main/dark_mode.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/drmungur/drmungur/main/light_mode.svg"
-    >
-    <img
-      alt="Dr Mungur's GitHub Profile README"
-      src="https://raw.githubusercontent.com/drmungur/drmungur/main/light_mode.svg"
-    >
-  </picture>
-</a>
-
-<h1 align="center">Hi, I'm Dr Mungur 👋</h1>
-
-<h3 align="center">Computer Science Student | Python Programmer | Future Software Developer</h3>
+<h1 align="center">drmungur</h1>
 
 <p align="center">
-  <a href="https://github.com/drmungur">
-    <img src="https://komarev.com/ghpvc/?username=drmungur&label=Profile%20Views&color=0e75b6&style=flat" alt="drmungur profile views">
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Python+%7C+Algorithms+%7C+Networking;Building+cool+projects+on+GitHub" alt="Typing SVG" />
 </p>
 
----
-
-## About Me
-
-- 🎓 I am a Computer Science student at the University of Prince Edward Island.
-- 💻 I am currently learning Python, algorithms, and data structures.
-- 🌐 I am interested in computer networking and socket programming.
-- 🧠 I enjoy solving programming problems and learning how software works.
-- 🚀 I am building projects to improve my programming and problem-solving skills.
-
-## Technologies and Skills
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" alt="PyCharm" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=drmungur&theme=github_dark" alt="Profile summary" />
 </p>
 
-- Python
-- Algorithms and data structures
-- Object-oriented programming
-- Recursion
-- Dynamic programming
-- Regular expressions
-- TCP and UDP networking
-- Git and GitHub
+<div align="center">
 
-## Currently Learning
-
-- 🐍 Advanced Python programming
-- 🌳 Data structures and algorithm analysis
-- 🔁 Recursive algorithms and dynamic programming
-- 🌐 Network programming using TCP and UDP
-- 🧩 Problem solving and software design
-
-## Featured Interests
-
-```text
-Algorithms        ████████████████████
-Python            ██████████████████░░
-Data Structures   █████████████████░░░
-Networking        ███████████████░░░░░
-GitHub            ████████████████░░░░
+```bash
+$ neofetch
 ```
 
-## GitHub Statistics
+</div>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=drmungur&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Dr Mungur's GitHub statistics"
-  />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=drmungur&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Dr Mungur's most used languages"
-  />
-</p>
+```text
+      .--.
+     |o_o |
+     |:_/ |
+    //   \ \
+   (|     | )
+  /'\_   _/`\
+  \___)=(___/
 
-## Contribution Streak
+drmungur
+───────────────
+OS: Windows / Linux / Android
+Uptime: learning every day
+Host: UPEI Computer Science
+Kernel: Python, C++, Git
+IDE: PyCharm, VS Code
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=drmungur&theme=tokyonight&hide_border=true"
-    alt="Dr Mungur's GitHub contribution streak"
-  />
-</p>
+Languages.Programming: Python, C++, JavaScript
+Languages.Computer: HTML, CSS, JSON, Markdown
+Languages.Other: English
+Hobbies.Software: Programming, GitHub, problem solving
+Hobbies.Learning: Algorithms, data structures, networking
+```
 
-## Connect With Me
+</td>
+<td width="50%" valign="top">
+
+### About Me
+
+- 🎓 Computer Science student at UPEI
+- 💻 Learning algorithms, data structures, and networking
+- 🐍 Python is my main language
+- 🚀 I like building projects and improving every day
+- 📚 I use GitHub for assignments and personal projects
+
+### Contact
+
+- GitHub: [drmungur](https://github.com/drmungur)
+
+### GitHub Stats
 
 <p align="left">
-  <a href="https://github.com/drmungur">
-    <img src="https://img.shields.io/badge/GitHub- drmungur-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=drmungur&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
 </p>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=drmungur&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  <img src="https://raw.githubusercontent.com/drmungur/drmungur/main/dark_mode.svg" alt="banner" />
 </p>
