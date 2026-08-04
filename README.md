@@ -1,190 +1,112 @@
-<!-- Header -->
-<div align="center">
-
-# 👋 Hi, I'm Dushyant Rai Mungur
-
-### 💻 Computer Science Student | Full Stack Developer | Cloud Enthusiast
-
-<img src="https://komarev.com/ghpvc/?username=drmungur&label=Profile%20Views&color=blue&style=flat" />
-
-</div>
-
----
-
-## 🚀 About Me
-
-🎓 Computer Science student at the **University of Prince Edward Island**
-
-💻 Aspiring **Full Stack Software Engineer** passionate about building scalable applications.
-
-☁️ Currently exploring:
-- AWS Cloud Development
-- DevOps Practices
-- Backend Architecture
-- Full Stack Development
-
-🔥 I enjoy solving problems, learning new technologies, and turning ideas into real-world applications.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,sql" />
-</p>
-
-
-### 🌐 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind" />
-</p>
-
-
-### ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,spring,express" />
-</p>
-
-
-### ☁️ Cloud & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,mysql,linux" />
-</p>
-
-
----
-
-# 📚 Currently Learning
-
-🚀 AWS Developer Associate
-
-⚛️ Modern Full Stack Development
-
-☕ Java Spring Boot
-
-🌐 Cloud-native applications
-
-🔧 DevOps fundamentals
-
-
----
-
-# 🚀 Featured Projects
-
-
-## 💼 Job Application Tracker
-
-A tool to organize and track internship/job applications.
-
-**Technologies:**
-
-JavaScript • React • Firebase
-
-
----
-
-## ☁️ Cloud Projects
-
-Building applications using AWS services.
-
-Learning:
-
-- AWS Lambda
-- S3
-- DynamoDB
-- IAM
-- Cloud Deployment
-
-
----
-
-## 🧠 Data Structures & Algorithms
-
-Practicing:
-
-- Arrays
-- Linked Lists
-- Trees
-- Graphs
-- Dynamic Programming
-
-Platforms:
-
-- LeetCode
-- HackerRank
-
-
----
-
-# 🏆 Certifications
-
-🏅 AWS Cloud Practitioner Essentials
-
-🏅 Deloitte Data Analytics Job Simulation
-
-🏅 HackerRank Python Certification
-
-🏅 IBM Web Development Fundamentals
-
-🏅 University of Helsinki Java Programming
-
-
----
-
-# 📊 GitHub Statistics
-
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=drmungur&show_icons=true&theme=tokyonight" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=drmungur&theme=tokyonight" />
-
-</div>
-
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/drmungur/drmungur/output/github-contribution-grid-snake.svg" />
-
-</div>
-
-
----
-
-# 📫 Connect With Me
-
+<a href="https://github.com/drmungur">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/drmungur/drmungur/main/dark_mode.svg"
+    >
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/drmungur/drmungur/main/light_mode.svg"
+    >
+    <img
+      alt="Dr Mungur's GitHub Profile README"
+      src="https://raw.githubusercontent.com/drmungur/drmungur/main/light_mode.svg"
+    >
+  </picture>
+</a>
+
+<h1 align="center">Hi, I'm Dr Mungur 👋</h1>
+
+<h3 align="center">Computer Science Student | Python Programmer | Future Software Developer</h3>
 
 <p align="center">
-
-<a href="https://linkedin.com/in/drm360">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://github.com/drmungur">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
+  <a href="https://github.com/drmungur">
+    <img src="https://komarev.com/ghpvc/?username=drmungur&label=Profile%20Views&color=0e75b6&style=flat" alt="drmungur profile views">
+  </a>
 </p>
-
 
 ---
 
-<div align="center">
+## About Me
 
-### ⭐ Thanks for visiting my profile!
+- 🎓 I am a Computer Science student at the University of Prince Edward Island.
+- 💻 I am currently learning Python, algorithms, and data structures.
+- 🌐 I am interested in computer networking and socket programming.
+- 🧠 I enjoy solving programming problems and learning how software works.
+- 🚀 I am building projects to improve my programming and problem-solving skills.
 
-Let's build something amazing 🚀
+## Technologies and Skills
 
-</div>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" alt="PyCharm" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
+</p>
+
+- Python
+- Algorithms and data structures
+- Object-oriented programming
+- Recursion
+- Dynamic programming
+- Regular expressions
+- TCP and UDP networking
+- Git and GitHub
+
+## Currently Learning
+
+- 🐍 Advanced Python programming
+- 🌳 Data structures and algorithm analysis
+- 🔁 Recursive algorithms and dynamic programming
+- 🌐 Network programming using TCP and UDP
+- 🧩 Problem solving and software design
+
+## Featured Interests
+
+```text
+Algorithms        ████████████████████
+Python            ██████████████████░░
+Data Structures   █████████████████░░░
+Networking        ███████████████░░░░░
+GitHub            ████████████████░░░░
+```
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=drmungur&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Dr Mungur's GitHub statistics"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=drmungur&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Dr Mungur's most used languages"
+  />
+</p>
+
+## Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=drmungur&theme=tokyonight&hide_border=true"
+    alt="Dr Mungur's GitHub contribution streak"
+  />
+</p>
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://github.com/drmungur">
+    <img src="https://img.shields.io/badge/GitHub- drmungur-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
