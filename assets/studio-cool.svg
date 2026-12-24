@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Dushyant Rai — Engineering overview, stack, focus and contribution tapestry">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Dushyant Rai — Applied AI Engineering, Data and AI Analytics, and Software Development">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101923"/><stop offset=".55" stop-color="#172b3b"/><stop offset="1" stop-color="#203d4c"/></linearGradient>
   <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#477da4" stop-opacity=".08"/><stop offset=".5" stop-color="#80b8ce" stop-opacity=".42"/><stop offset="1" stop-color="#477da4" stop-opacity=".08"/></linearGradient>
@@ -39,8 +39,8 @@
 </g>
 <line x1="46" y1="397" x2="854" y2="397" class="line"/>
 <text x="46" y="427" class="section">03 / CURRENT DIRECTION</text>
-<text x="46" y="456" class="label">Applied AI  ·  Analytics  ·  Product-minded engineering</text>
-<text x="46" y="484" class="tiny">Build → measure → learn → improve</text>
+<text x="46" y="456" class="label">Applied AI Engineering  ·  Data / AI Analytics  ·  Software Development</text>
+<text x="46" y="484" class="tiny">Build intelligent products · turn data into insight · engineer reliable software</text>
 <g transform="translate(720 45)">
   <circle cx="72" cy="48" r="46" fill="none" stroke="#7eacc6" stroke-opacity=".2"/>
   <circle cx="72" cy="48" r="34" fill="none" stroke="#7eacc6" stroke-opacity=".3" stroke-dasharray="3 6"/>
