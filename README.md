@@ -1,19 +1,9 @@
 <p align="center">
-  <a href="https://github.com/drmungur">
-    <img src="https://raw.githubusercontent.com/pratikforge/pratikforge/main/assets/hero-impasto-cool.gif" alt="Cool impasto oil-painting coastal horizon" width="100%" />
-  </a>
+  <img src="./assets/engineering-dashboard.svg" alt="Dushyant Rai — Applied AI Engineering, Data and AI Analytics, Software Development" width="100%" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-direction.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/studio-direction.svg" />
-    <img alt="Dushyant Rai — Overview, Stack and Current Direction" src="./assets/studio-direction.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pratikforge/pratikforge/main/assets/divider-impasto-cool.png" alt="Cool impasto oil brushstroke divider" width="100%" />
+  <img src="https://ghchart.rshah.org/409ba5/drmungur" alt="Dushyant Rai's GitHub contribution graph" width="100%" />
 </p>
 
 <p align="center">
