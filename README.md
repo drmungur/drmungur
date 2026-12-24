@@ -6,9 +6,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-cool.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/studio-cool.svg" />
-    <img alt="Dushyant Rai — Overview, Stack and Current Direction" src="./assets/studio-cool.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-direction.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/studio-direction.svg" />
+    <img alt="Dushyant Rai — Overview, Stack and Current Direction" src="./assets/studio-direction.svg" width="100%" />
   </picture>
 </p>
 
